@@ -1,0 +1,6 @@
+texts.json: 20137 rows, columns ['text', 'label']
+length floor 200 chars: kept 16077 of 19999 (3922 below cutoff)
+phishing fraction: 0.3739
+train n= 11253  phishing 0.3725  median   998 chars  -> train.csv
+val   n=  2412  phishing 0.3769  median  1029 chars  -> val.csv
+test  n=  2412  phishing 0.3773  median  1022 chars  -> test.csv

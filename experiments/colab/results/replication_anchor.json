@@ -1,0 +1,23 @@
+{
+  "n_test": 2412,
+  "phishing_fraction": 0.37728026533996684,
+  "observed": {
+    "accuracy": 0.9966832504145937,
+    "precision": 0.9956043956043956,
+    "recall": 0.9956043956043956,
+    "false_positive_rate": 0.002663115845539281
+  },
+  "card": {
+    "accuracy": 0.9717,
+    "precision": 0.9658,
+    "recall": 0.967,
+    "false_positive_rate": 0.0249
+  },
+  "gap": {
+    "accuracy": 0.024983250414593705,
+    "precision": 0.029804395604395628,
+    "recall": 0.02860439560439565,
+    "false_positive_rate": -0.022236884154460717
+  },
+  "note": "Different evaluation population; training overlap is possible."
+}

@@ -1,0 +1,47 @@
+{
+  "dataset": "ealvaradob/phishing-dataset",
+  "revision": "55caf9af01ae498d68ff44886ff69a4b165eb54b",
+  "source_sha256": "2479fdb94abb59332cc747f7b823a1651921b9828240c5dad0ffdba66ab02581",
+  "source_filename": "texts.json",
+  "raw_count": 20137,
+  "after_cleaning": 19999,
+  "after_filter": 16077,
+  "phishing_after_filter": 6011,
+  "minimum_characters": 200,
+  "split_seed": 42,
+  "split_fractions": [
+    0.7,
+    0.15,
+    0.15000000000000005
+  ],
+  "splits": {
+    "train": {
+      "n": 11253,
+      "phishing": 4192,
+      "benign": 7061,
+      "sha256": "e5aaa54452a6562495900cad5658de2908c074487b48826ff408b9e6392eed45"
+    },
+    "val": {
+      "n": 2412,
+      "phishing": 909,
+      "benign": 1503,
+      "sha256": "d77751ebb953d8043920b5c75abb8c0093e48b4e4acf752bd439b492d6a0c2a1"
+    },
+    "test": {
+      "n": 2412,
+      "phishing": 910,
+      "benign": 1502,
+      "sha256": "ba063daf178a626f9e1d8c2cee0059f1fe58011954ebaea9547d05cddfd73638"
+    }
+  },
+  "versions": {
+    "torch": "2.14.1+cu130",
+    "transformers": "4.57.6",
+    "huggingface_hub": "0.36.2",
+    "datasets": "5.0.1",
+    "scikit-learn": "1.6.1",
+    "pandas": "2.2.3",
+    "numpy": "2.4.6",
+    "matplotlib": "3.10.0"
+  }
+}

@@ -1,0 +1,22 @@
+data/
+results/*.npy
+.cache/
+__pycache__/
+*.pyc
+.venv/
+.ipynb_checkpoints/
+.env
+# Keep actual Wulver job logs in experiments/wulver/logs/.
+
+# Colab score arrays are retained for private verification, not Git.
+experiments/colab/results/*.npy
+
+# Keep generated per-message scores and learned keyword lists out of Git.
+*.npy
+*.npz
+results/keywords.json
+experiments/colab/results/keywords.json
+*.pt
+*.pth
+*.safetensors
+*.bin

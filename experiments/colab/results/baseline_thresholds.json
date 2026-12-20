@@ -1,0 +1,29 @@
+{
+  "threshold_keyword": 2.3428273903247927,
+  "threshold_tfidf": 0.6053650076978379,
+  "keyword_list_size": 1000,
+  "target_recall": 0.95,
+  "selected_on": "val",
+  "split_hashes": {
+    "train": "e5aaa54452a6562495900cad5658de2908c074487b48826ff408b9e6392eed45",
+    "val": "d77751ebb953d8043920b5c75abb8c0093e48b4e4acf752bd439b492d6a0c2a1",
+    "test": "ba063daf178a626f9e1d8c2cee0059f1fe58011954ebaea9547d05cddfd73638"
+  },
+  "keywords_sha256": "969a4b1c0e8b87a6072d0c10e785d7b7662c28ee4d4bbaee4d51baa0fc46c37a",
+  "score_hashes": {
+    "scores_keyword_val.npy": "9a1ac60a7feaf245e55101e73f902c774409fa86448a71c5f3bc39656d38efa6",
+    "scores_tfidf_val.npy": "8569183a702d4e8443eedcf1e099611097f3340b46b759b4e42faab97519a8a7",
+    "scores_keyword_test.npy": "78ad6edd497536625f8b3fc075942520701838a46cd6345c54285a6af7bacd07",
+    "scores_tfidf_test.npy": "f2bac4f80a5b4286d4d0108a7f692a2262054498b87619b4f0471c132082cc5c"
+  },
+  "versions": {
+    "torch": "2.14.1+cu130",
+    "transformers": "4.57.6",
+    "huggingface_hub": "0.36.2",
+    "datasets": "5.0.1",
+    "scikit-learn": "1.6.1",
+    "pandas": "2.2.3",
+    "numpy": "2.4.6",
+    "matplotlib": "3.10.0"
+  }
+}

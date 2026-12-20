@@ -1,0 +1,191 @@
+none @ 0.0: 500 phishing messages, 0.00 edits per message on average
+{
+  "kind": "none",
+  "strength": 0.0,
+  "seed": 0,
+  "n": 500,
+  "mean_edits": 0.0,
+  "changed_messages": 0,
+  "threshold_selected_on": "val",
+  "threshold_keyword": 2.3428273903247927,
+  "threshold_bert": 9.934185981750488,
+  "keyword_list_size": 1000,
+  "model_revision": "fa8fb73a007174c410ab7160d4e4c6e6b8d998d4",
+  "test_sha256": "ba063daf178a626f9e1d8c2cee0059f1fe58011954ebaea9547d05cddfd73638",
+  "bert_run_sha256": "330cab8067301badbe87fae3fdcead628fdfba62e3b1d15a3588161ac078c7d7",
+  "baseline_run_sha256": "ce33f1e0bfee39a70e5c148c04da30d2f1e5e22d7001b24f39ef868880dcbc53",
+  "sample_seed": 42,
+  "sample_cap": 500,
+  "recall_keyword": 0.956,
+  "recall_bert": 0.97
+}
+synonym @ 0.5: 500 phishing messages, 10.38 edits per message on average
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1797789652.368596    6559 cpu_feature_guard.cc:227] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: AVX2 AVX512F FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+Loaded ealvaradob/bert-finetuned-phishing on cuda; revision fa8fb73a007174c410ab7160d4e4c6e6b8d998d4; labels {0: 'benign', 1: 'phishing'}; phishing index 1
+  16/500  17.51 messages/s
+  336/500  22.80 messages/s
+{
+  "kind": "synonym",
+  "strength": 0.5,
+  "seed": 0,
+  "n": 500,
+  "mean_edits": 10.38,
+  "changed_messages": 488,
+  "threshold_selected_on": "val",
+  "threshold_keyword": 2.3428273903247927,
+  "threshold_bert": 9.934185981750488,
+  "keyword_list_size": 1000,
+  "model_revision": "fa8fb73a007174c410ab7160d4e4c6e6b8d998d4",
+  "test_sha256": "ba063daf178a626f9e1d8c2cee0059f1fe58011954ebaea9547d05cddfd73638",
+  "bert_run_sha256": "330cab8067301badbe87fae3fdcead628fdfba62e3b1d15a3588161ac078c7d7",
+  "baseline_run_sha256": "ce33f1e0bfee39a70e5c148c04da30d2f1e5e22d7001b24f39ef868880dcbc53",
+  "sample_seed": 42,
+  "sample_cap": 500,
+  "recall_keyword": 0.962,
+  "recall_bert": 0.97
+}
+obfuscate @ 0.5: 500 phishing messages, 10.64 edits per message on average
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1797789690.539013    6742 cpu_feature_guard.cc:227] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: AVX2 AVX512F FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+Loaded ealvaradob/bert-finetuned-phishing on cuda; revision fa8fb73a007174c410ab7160d4e4c6e6b8d998d4; labels {0: 'benign', 1: 'phishing'}; phishing index 1
+  16/500  17.41 messages/s
+  336/500  21.51 messages/s
+{
+  "kind": "obfuscate",
+  "strength": 0.5,
+  "seed": 0,
+  "n": 500,
+  "mean_edits": 10.638,
+  "changed_messages": 485,
+  "threshold_selected_on": "val",
+  "threshold_keyword": 2.3428273903247927,
+  "threshold_bert": 9.934185981750488,
+  "keyword_list_size": 1000,
+  "model_revision": "fa8fb73a007174c410ab7160d4e4c6e6b8d998d4",
+  "test_sha256": "ba063daf178a626f9e1d8c2cee0059f1fe58011954ebaea9547d05cddfd73638",
+  "bert_run_sha256": "330cab8067301badbe87fae3fdcead628fdfba62e3b1d15a3588161ac078c7d7",
+  "baseline_run_sha256": "ce33f1e0bfee39a70e5c148c04da30d2f1e5e22d7001b24f39ef868880dcbc53",
+  "sample_seed": 42,
+  "sample_cap": 500,
+  "recall_keyword": 0.866,
+  "recall_bert": 0.964
+}
+dropkw @ 0.5: 500 phishing messages, 10.64 edits per message on average
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1797789730.520152    6933 cpu_feature_guard.cc:227] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: AVX2 AVX512F FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+Loaded ealvaradob/bert-finetuned-phishing on cuda; revision fa8fb73a007174c410ab7160d4e4c6e6b8d998d4; labels {0: 'benign', 1: 'phishing'}; phishing index 1
+  16/500  17.46 messages/s
+  336/500  20.37 messages/s
+{
+  "kind": "dropkw",
+  "strength": 0.5,
+  "seed": 0,
+  "n": 500,
+  "mean_edits": 10.638,
+  "changed_messages": 487,
+  "threshold_selected_on": "val",
+  "threshold_keyword": 2.3428273903247927,
+  "threshold_bert": 9.934185981750488,
+  "keyword_list_size": 1000,
+  "model_revision": "fa8fb73a007174c410ab7160d4e4c6e6b8d998d4",
+  "test_sha256": "ba063daf178a626f9e1d8c2cee0059f1fe58011954ebaea9547d05cddfd73638",
+  "bert_run_sha256": "330cab8067301badbe87fae3fdcead628fdfba62e3b1d15a3588161ac078c7d7",
+  "baseline_run_sha256": "ce33f1e0bfee39a70e5c148c04da30d2f1e5e22d7001b24f39ef868880dcbc53",
+  "sample_seed": 42,
+  "sample_cap": 500,
+  "recall_keyword": 0.858,
+  "recall_bert": 0.966
+}
+synonym @ 1.0: 500 phishing messages, 20.29 edits per message on average
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1797789772.347953    7128 cpu_feature_guard.cc:227] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: AVX2 AVX512F FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+Loaded ealvaradob/bert-finetuned-phishing on cuda; revision fa8fb73a007174c410ab7160d4e4c6e6b8d998d4; labels {0: 'benign', 1: 'phishing'}; phishing index 1
+  16/500  16.67 messages/s
+  336/500  20.26 messages/s
+{
+  "kind": "synonym",
+  "strength": 1.0,
+  "seed": 0,
+  "n": 500,
+  "mean_edits": 20.288,
+  "changed_messages": 488,
+  "threshold_selected_on": "val",
+  "threshold_keyword": 2.3428273903247927,
+  "threshold_bert": 9.934185981750488,
+  "keyword_list_size": 1000,
+  "model_revision": "fa8fb73a007174c410ab7160d4e4c6e6b8d998d4",
+  "test_sha256": "ba063daf178a626f9e1d8c2cee0059f1fe58011954ebaea9547d05cddfd73638",
+  "bert_run_sha256": "330cab8067301badbe87fae3fdcead628fdfba62e3b1d15a3588161ac078c7d7",
+  "baseline_run_sha256": "ce33f1e0bfee39a70e5c148c04da30d2f1e5e22d7001b24f39ef868880dcbc53",
+  "sample_seed": 42,
+  "sample_cap": 500,
+  "recall_keyword": 0.96,
+  "recall_bert": 0.974
+}
+obfuscate @ 1.0: 500 phishing messages, 20.73 edits per message on average
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1797789813.867200    7323 cpu_feature_guard.cc:227] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: AVX2 AVX512F FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+Loaded ealvaradob/bert-finetuned-phishing on cuda; revision fa8fb73a007174c410ab7160d4e4c6e6b8d998d4; labels {0: 'benign', 1: 'phishing'}; phishing index 1
+  16/500  16.18 messages/s
+  336/500  20.10 messages/s
+{
+  "kind": "obfuscate",
+  "strength": 1.0,
+  "seed": 0,
+  "n": 500,
+  "mean_edits": 20.734,
+  "changed_messages": 487,
+  "threshold_selected_on": "val",
+  "threshold_keyword": 2.3428273903247927,
+  "threshold_bert": 9.934185981750488,
+  "keyword_list_size": 1000,
+  "model_revision": "fa8fb73a007174c410ab7160d4e4c6e6b8d998d4",
+  "test_sha256": "ba063daf178a626f9e1d8c2cee0059f1fe58011954ebaea9547d05cddfd73638",
+  "bert_run_sha256": "330cab8067301badbe87fae3fdcead628fdfba62e3b1d15a3588161ac078c7d7",
+  "baseline_run_sha256": "ce33f1e0bfee39a70e5c148c04da30d2f1e5e22d7001b24f39ef868880dcbc53",
+  "sample_seed": 42,
+  "sample_cap": 500,
+  "recall_keyword": 0.162,
+  "recall_bert": 0.952
+}
+dropkw @ 1.0: 500 phishing messages, 20.73 edits per message on average
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1797789855.578667    7522 cpu_feature_guard.cc:227] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: AVX2 AVX512F FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+Loaded ealvaradob/bert-finetuned-phishing on cuda; revision fa8fb73a007174c410ab7160d4e4c6e6b8d998d4; labels {0: 'benign', 1: 'phishing'}; phishing index 1
+  16/500  15.36 messages/s
+  336/500  20.30 messages/s
+{
+  "kind": "dropkw",
+  "strength": 1.0,
+  "seed": 0,
+  "n": 500,
+  "mean_edits": 20.734,
+  "changed_messages": 487,
+  "threshold_selected_on": "val",
+  "threshold_keyword": 2.3428273903247927,
+  "threshold_bert": 9.934185981750488,
+  "keyword_list_size": 1000,
+  "model_revision": "fa8fb73a007174c410ab7160d4e4c6e6b8d998d4",
+  "test_sha256": "ba063daf178a626f9e1d8c2cee0059f1fe58011954ebaea9547d05cddfd73638",
+  "bert_run_sha256": "330cab8067301badbe87fae3fdcead628fdfba62e3b1d15a3588161ac078c7d7",
+  "baseline_run_sha256": "ce33f1e0bfee39a70e5c148c04da30d2f1e5e22d7001b24f39ef868880dcbc53",
+  "sample_seed": 42,
+  "sample_cap": 500,
+  "recall_keyword": 0.056,
+  "recall_bert": 0.942
+}
+Test-curve comparison (target recall at least 0.95)
+keyword rules                thr=   2.5245  recall=0.9505  FPR=0.4268  prec=0.5744  acc=0.7156
+tfidf + logreg               thr=   0.6429  recall=0.9505  FPR=0.0033  prec=0.9943  acc=0.9793
+bert-finetuned-phishing      thr=  10.5305  recall=0.9505  FPR=0.0000  prec=1.0000  acc=0.9813
+Test performance at validation-selected thresholds
+keyword rules                thr=   2.3428  recall=0.9560  FPR=0.4427  prec=0.5668  acc=0.7077
+tfidf + logreg               thr=   0.6054  recall=0.9571  FPR=0.0053  prec=0.9909  acc=0.9805
+bert-finetuned-phishing      thr=   9.9342  recall=0.9681  FPR=0.0000  prec=1.0000  acc=0.9880

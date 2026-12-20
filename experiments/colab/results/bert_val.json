@@ -1,0 +1,10 @@
+{
+  "system": "bert (val)",
+  "threshold": 9.934185981750488,
+  "recall": 0.9504950495049505,
+  "fpr": 0.0006653359946773121,
+  "precision": 0.9988439306358381,
+  "accuracy": 0.9809286898839138,
+  "threshold_selected_on": "val",
+  "target_recall": 0.95
+}

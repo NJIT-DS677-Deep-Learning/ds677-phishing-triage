@@ -1,0 +1,24 @@
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1797789254.993675    4755 cpu_feature_guard.cc:227] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: AVX2 AVX512F FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+Loaded ealvaradob/bert-finetuned-phishing on cuda; revision fa8fb73a007174c410ab7160d4e4c6e6b8d998d4; labels {0: 'benign', 1: 'phishing'}; phishing index 1
+Scoring 2412 validation messages
+  16/2412  8.30 messages/s
+  336/2412  21.74 messages/s
+  656/2412  22.60 messages/s
+  976/2412  22.72 messages/s
+  1296/2412  22.59 messages/s
+  1616/2412  22.29 messages/s
+  1936/2412  21.77 messages/s
+  2256/2412  21.44 messages/s
+Scoring 2412 test messages
+  16/2412  20.35 messages/s
+  336/2412  20.82 messages/s
+  656/2412  20.88 messages/s
+  976/2412  20.88 messages/s
+  1296/2412  20.76 messages/s
+  1616/2412  20.67 messages/s
+  1936/2412  20.62 messages/s
+  2256/2412  20.64 messages/s
+bert (val)                   thr=   9.9342  recall=0.9505  FPR=0.0007  prec=0.9988  acc=0.9809
+bert (test)                  thr=   9.9342  recall=0.9681  FPR=0.0000  prec=1.0000  acc=0.9880

@@ -1,0 +1,20 @@
+{
+  "kind": "synonym",
+  "strength": 1.0,
+  "seed": 0,
+  "n": 500,
+  "mean_edits": 20.288,
+  "changed_messages": 488,
+  "threshold_selected_on": "val",
+  "threshold_keyword": 2.3428273903247927,
+  "threshold_bert": 9.934185981750488,
+  "keyword_list_size": 1000,
+  "model_revision": "fa8fb73a007174c410ab7160d4e4c6e6b8d998d4",
+  "test_sha256": "ba063daf178a626f9e1d8c2cee0059f1fe58011954ebaea9547d05cddfd73638",
+  "bert_run_sha256": "330cab8067301badbe87fae3fdcead628fdfba62e3b1d15a3588161ac078c7d7",
+  "baseline_run_sha256": "ce33f1e0bfee39a70e5c148c04da30d2f1e5e22d7001b24f39ef868880dcbc53",
+  "sample_seed": 42,
+  "sample_cap": 500,
+  "recall_keyword": 0.96,
+  "recall_bert": 0.974
+}

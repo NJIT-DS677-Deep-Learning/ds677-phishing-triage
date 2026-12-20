@@ -1,0 +1,53 @@
+{
+  "environment": "Google Colab (not Wulver)",
+  "started_utc": "2026-12-20T17:50:57.209973+00:00",
+  "gpu": "Tesla T4",
+  "steps": [
+    {
+      "step": "01_prepare_data",
+      "exit_code": 0,
+      "started_utc": "2026-12-20T17:51:15.871058+00:00",
+      "ended_utc": "2026-12-20T17:51:24.160200+00:00",
+      "seconds": 8.289142
+    },
+    {
+      "step": "02_baselines",
+      "exit_code": 0,
+      "started_utc": "2026-12-20T17:51:24.161934+00:00",
+      "ended_utc": "2026-12-20T17:51:54.644002+00:00",
+      "seconds": 30.482068
+    },
+    {
+      "step": "03_bert_inference",
+      "exit_code": 0,
+      "started_utc": "2026-12-20T17:54:01.029481+00:00",
+      "ended_utc": "2026-12-20T17:58:41.936150+00:00",
+      "seconds": 280.906669
+    },
+    {
+      "step": "04_compare",
+      "exit_code": 0,
+      "started_utc": "2026-12-20T17:58:41.937159+00:00",
+      "ended_utc": "2026-12-20T17:58:43.000709+00:00",
+      "seconds": 1.06355
+    },
+    {
+      "step": "05_robustness_and_figures",
+      "exit_code": 0,
+      "started_utc": "2026-12-20T18:00:42.247064+00:00",
+      "ended_utc": "2026-12-20T18:04:52.797595+00:00",
+      "seconds": 250.550531
+    },
+    {
+      "step": "06_demo",
+      "exit_code": 0,
+      "started_utc": "2026-12-20T18:04:52.806601+00:00",
+      "ended_utc": "2026-12-20T18:05:23.996625+00:00",
+      "seconds": 31.190024
+    }
+  ],
+  "missing_outputs": [],
+  "core_experiment_complete": true,
+  "demo_executed": true,
+  "wulver_execution": false
+}

@@ -1,0 +1,23 @@
+{
+  "target_recall": 0.95,
+  "test_curve": {
+    "bert_fpr": 0.0,
+    "keyword_fpr": 0.42676431424766975,
+    "bert_recall": 0.9505494505494505,
+    "keyword_recall": 0.9505494505494505,
+    "bert_under_5pct": true,
+    "keyword_over_20pct": true,
+    "both_numeric_conditions_met": true
+  },
+  "validation_threshold_test": {
+    "bert_fpr": 0.0,
+    "keyword_fpr": 0.44274300932090543,
+    "bert_recall": 0.9681318681318681,
+    "keyword_recall": 0.9560439560439561,
+    "recall_target_met": {
+      "bert": true,
+      "keyword": true
+    }
+  },
+  "limitation": "The checkpoint was fine-tuned using the same dataset source. Exact training/test overlap is unknown. Numeric curve results alone do not establish performance on independent data."
+}

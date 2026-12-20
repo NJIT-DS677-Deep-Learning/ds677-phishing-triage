@@ -1,0 +1,36 @@
+{
+  "model": "ealvaradob/bert-finetuned-phishing",
+  "revision": "fa8fb73a007174c410ab7160d4e4c6e6b8d998d4",
+  "id2label": {
+    "0": "benign",
+    "1": "phishing"
+  },
+  "phishing_index": 1,
+  "device": "cuda",
+  "score_type": "logit_margin",
+  "max_tokens": 256,
+  "target_recall": 0.95,
+  "threshold_selected_on": "val",
+  "threshold": 9.934185981750488,
+  "split_hashes": {
+    "train": "e5aaa54452a6562495900cad5658de2908c074487b48826ff408b9e6392eed45",
+    "val": "d77751ebb953d8043920b5c75abb8c0093e48b4e4acf752bd439b492d6a0c2a1",
+    "test": "ba063daf178a626f9e1d8c2cee0059f1fe58011954ebaea9547d05cddfd73638"
+  },
+  "score_hashes": {
+    "scores_bert_val.npy": "3d65d47b4c4b48c7424743876628618295eb2196865aaba08299c49940dea6ad",
+    "scores_bert_test.npy": "2145fc25217e4a712913571e0119ad4cb9bfaaf207f88c5cb50c6c6c2a8468c7",
+    "probs_bert_val.npy": "9b49ec61dd32b7ed5c505f877bdd5b0fa7465bc1840e4a9868328b484cad54c6",
+    "probs_bert_test.npy": "f42bcbde817efe7f1a3efa936d428eda15c3c5db2e745df0894fdc2b9ea3ae7f"
+  },
+  "versions": {
+    "torch": "2.14.1+cu130",
+    "transformers": "4.57.6",
+    "huggingface_hub": "0.36.2",
+    "datasets": "5.0.1",
+    "scikit-learn": "1.6.1",
+    "pandas": "2.2.3",
+    "numpy": "2.4.6",
+    "matplotlib": "3.10.0"
+  }
+}
