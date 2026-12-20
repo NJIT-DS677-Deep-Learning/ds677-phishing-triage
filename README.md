@@ -5,7 +5,7 @@
 DS 677 Deep Learning, Fall 2026 — Ananda Kumar Tanguturi
 Industry Application track (individual project)
 
-**Status (20 December 2026):** The complete experiment and demo ran successfully in Google Colab using a Tesla T4 GPU. The experiment outputs, figures, and logs are saved under `experiments/colab/`. A private interim repository was created at https://github.com/at2355-git/ds677-phishing-triage. I have not yet been invited to the course organization. I was unable to establish a Wulver session: SSH returned access denied after Duo authentication, and Open OnDemand reported that my account was not assigned to the application. The Wulver job, course repository, final PDF and video are still pending. The root `results/` folder is intentionally empty for a separate fresh Wulver run.
+**Status (20 December 2026):** The complete experiment and demo ran successfully in Google Colab using a Tesla T4 GPU. The experiment outputs, figures, and logs are saved under `experiments/colab/`. An interim public repository was created at https://github.com/at2355-git/ds677-phishing-triage. I have not yet been invited to the course organization. I was unable to establish a Wulver session: SSH returned access denied after Duo authentication, and Open OnDemand reported that my account was not assigned to the application. The Wulver job, course repository, final PDF and video are still pending. The root `results/` folder is intentionally empty for a separate fresh Wulver run.
 
 ## Motivation
 
@@ -68,7 +68,7 @@ sbatch --account="$WULVER_ACCOUNT" experiments/wulver/run_perturbation.sbatch
 
 The array covers the seven configurations from the original study, one at a time. The batch settings follow the saved course guide; verify actual account, environment, partition access and time limit on Wulver. The checkpoint and dataset must be accessible or cached in the course directory. Run figure generation on an allocated compute node or locally after copying the results and data needed for the charts.
 
-Keep the actual logs in `experiments/wulver/logs/`. Do not mix the Colab outputs with the Wulver outputs. Raw data, per-message score arrays and the learned keyword list are retained outside the repository. The private interim repository is not a substitute for the required course organization repository.
+Keep the actual logs in `experiments/wulver/logs/`. Do not mix the Colab outputs with the Wulver outputs. Raw data, per-message score arrays and the learned keyword list are retained outside the repository. The interim public repository is not a substitute for the required course organization repository.
 
 ## Outputs
 

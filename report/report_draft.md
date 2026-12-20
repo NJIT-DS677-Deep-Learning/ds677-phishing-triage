@@ -4,7 +4,7 @@ DS 677 Deep Learning — Milestone 3
 Ananda Kumar Tanguturi — Individual project
 
 **Draft — based on the verified Google Colab run, 20 December 2026.**  
-Interim private repository: https://github.com/at2355-git/ds677-phishing-triage  
+Interim public repository: https://github.com/at2355-git/ds677-phishing-triage  
 Course GitHub repository: [add actual course repository URL]  
 Video presentation: [add actual video URL]  
 Wulver experiment: pending (access issue); add actual job and log details.
